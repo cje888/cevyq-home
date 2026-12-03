@@ -257,6 +257,21 @@ section{padding:110px 0;position:relative;overflow-x:clip}
 .svc .go{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
 .vis{position:relative}
 
+/* big service blocks (homepage sample) */
+.bigsvc{padding:60px 0;border-top:1px solid var(--line)}
+.bigsvc:first-of-type{border-top:0}
+.bigsvc .bvis{position:relative;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,var(--navy),var(--deep));padding:48px;display:flex;justify-content:center;align-items:center;box-shadow:0 40px 90px -40px rgba(0,0,0,.75)}
+.bigsvc .bvis img{width:100%;max-width:640px;border-radius:16px;box-shadow:0 30px 70px -30px rgba(0,0,0,.7);display:block}
+.bigsvc .bvis.cards{gap:22px;flex-wrap:wrap}
+.bigsvc .bvis.cards img{width:220px;max-width:42%;border-radius:18px;border:5px solid #02050d;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.bigsvc .bvis.site .browser{width:min(560px,100%)}
+.bigsvc .btxt{margin-top:32px;text-align:center}
+.bigsvc .btxt .num{font-family:Unbounded,sans-serif;font-size:14px;font-weight:600;color:var(--sky)}
+.bigsvc .btxt h3{font-family:Unbounded,sans-serif;font-size:clamp(26px,3vw,38px);font-weight:600;line-height:1.1;margin-top:10px}
+.bigsvc .btxt p{color:var(--soft);margin-top:14px;max-width:46ch;margin-left:auto;margin-right:auto}
+.bigsvc .btxt .go{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.bigsvc .btxt .hint{text-align:center}
+
 /* price chips */
 .pricebox{margin-top:22px;display:inline-flex;flex-direction:column;gap:12px;padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
 .pricebox .big{font-family:Unbounded,sans-serif;font-size:34px;font-weight:600;line-height:1}
@@ -423,6 +438,8 @@ footer .brand b{font-size:14px;color:#cfd9ec}
  .trio{grid-template-columns:1fr;gap:34px}
  section{padding:80px 0}
  .svc{padding:56px 0}
+ .bigsvc{padding:44px 0}
+ .bigsvc .bvis{padding:28px}
 }
 @media (max-width:440px){
  body{font-size:16.5px}
