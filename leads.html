@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#081633">
+<title>Lead lists, checked by hand | CEVYQ Group</title>
+<meta name="description" content="Owners' direct numbers, ratings and website problems for your exact trade and area. Every lead is checked by a person, so you stop calling dead numbers.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lead lists, checked by hand | CEVYQ Group">
+<meta property="og:description" content="Owners' direct numbers, ratings and website problems for your exact trade and area.">
+<meta property="og:url" content="https://cevyq.com/leads.html">
+<meta property="og:image" content="https://cevyq.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="cq-mark.png">
+<link rel="apple-touch-icon" href="cq-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Michroma&display=swap" rel="stylesheet">
+<script src="https://cevyq-stats.chris-e41.workers.dev/t.js" data-card="cevyq-home" data-name="CEVYQ leads page (cevyq.com)" defer></script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="CEVYQ Group home"><img src="cq-mark.png" alt=""><b>CEVYQ</b></a>
+  <nav class="navr"><a class="lnk" href="index.html#try">Try it</a><a class="lnk" href="index.html#build">What we build</a><a class="lnk" href="index.html#faq">Questions</a>
+    <a class="pill" data-t="whatsapp" target="_blank" rel="noopener" href="https://wa.me/66631101888?text=Hi%20Chris%2C%20I%20found%20CEVYQ%20online."><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-4.7A8.5 8.5 0 1 1 20.5 11.6z"/></svg><span>WhatsApp</span></a></nav>
+</div></header>
+
+<main id="top">
+<section style="padding-top:150px"><div class="wrap">
+  <span class="eyebrow rv">What we build</span>
+  <h2 class="h2 display rv d1">Lead lists, checked by hand</h2>
+
+  <div class="svc" style="border-top:0">
+    <div class="rv">
+      <p>Owners' direct numbers, ratings and website problems for your exact trade and area. Every lead is checked by a person, so you stop calling dead numbers.</p>
+      <div class="fields"><span>Business name</span><span>Owner</span><span>Direct mobile</span><span>Email</span><span>Google rating</span><span>Website problems</span><span>Area</span></div>
+      <div class="go"><a class="btn wa" id="lxGo" data-t="whatsapp_leads" target="_blank" rel="noopener" href="#">Get a free sample</a></div>
+    </div>
+    <div class="vis rv d2">
+      <div class="lx">
+        <div class="ctl"><select id="lxTrade" aria-label="Trade"></select><select id="lxArea" aria-label="Area"></select></div>
+        <div class="tbl"><table><thead><tr><th>Business</th><th>Mobile</th><th>Rating</th><th>Website</th><th>Checked</th></tr></thead><tbody id="lxBody"></tbody></table></div>
+        <div class="ft"><span id="lxNote">Sample. Made up businesses.</span><button id="lxDl" data-t="leads_sample_csv">Download sample</button></div>
+      </div>
+      <div class="proof dash"><div class="lbl">How leads get found</div><div class="row"><img src="img/dash-prospector.webp" alt="CEVYQ Prospector, the tool used to find and check leads" loading="lazy"></div></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span class="brand"><img src="cq-mark.png" alt="" style="width:28px"><b>CEVYQ</b></span><span>CEVYQ Group, Business &amp; Technology Solutions</span><a href="/privacy.html" style="color:#7f90b0">Privacy Policy</a></div></footer>
+
+<script src="js/site.js"></script>
+<script>
+const {$, WA, esc} = CQ;
+
+/* ---------- Lead list sample ---------- */
+const LX_TRADES = [['Roofers','Roofing'],['Electricians','Electrical'],['Plumbers','Plumbing'],['Cleaners','Cleaning'],['Mechanics','Auto Repairs'],['Builders','Building']];
+const LX_AREAS = [['Manchester','UK'],['Leeds','UK'],['London','UK'],['Austin','US'],['Tampa','US'],['Sydney','AU'],['Auckland','NZ'],['Cape Town','SA']];
+const FIRST = ['Northgate','Hale','Riverside','Oakfield','Summit','Bridgeway','Kingsley','Ashford','Westbrook','Highpoint','Elm Park','Crown'];
+const WEB = [['No website','bad'],['Bad on phones','bad'],['Slow','mid'],['No reviews','mid'],['Good','good']];
+let seed = 1; const rnd = () => (seed = (seed*9301+49297)%233280)/233280;
+const phone = cc => cc==='UK' ? '07700 900 ' + String(Math.floor(rnd()*900)+100) : cc==='US' ? '(512) 555 01' + String(Math.floor(rnd()*90)+10) : cc==='AU' ? '0491 570 ' + String(Math.floor(rnd()*900)+100) : cc==='NZ' ? '021 555 ' + String(Math.floor(rnd()*9000)+1000) : '082 555 ' + String(Math.floor(rnd()*9000)+1000);
+const mask = p => p.slice(0, p.length-4) + '••••';
+let lxRows = [];
+$('#lxTrade').innerHTML = LX_TRADES.map((t,i)=>'<option value="'+i+'">'+t[0]+'</option>').join('');
+$('#lxArea').innerHTML = LX_AREAS.map((a,i)=>'<option value="'+i+'">'+a[0]+'</option>').join('');
+function renderLX(){
+  const ti=+$('#lxTrade').value, ai=+$('#lxArea').value, t=LX_TRADES[ti], a=LX_AREAS[ai];
+  seed = ti*31 + ai*7 + 3;
+  const names = FIRST.slice().sort(()=>rnd()-.5).slice(0,5);
+  lxRows = names.map(n=>{ const w = WEB[Math.floor(rnd()*WEB.length)]; return {n:n+' '+t[1], a:a[0], p:phone(a[1]), r:(4 + rnd()*0.9).toFixed(1), w}; });
+  $('#lxBody').innerHTML = lxRows.map((r,i)=>'<tr style="animation-delay:'+(i*70)+'ms"><td><b>'+esc(r.n)+'</b><span>'+esc(r.a)+'</span></td><td>'+mask(r.p)+'</td><td>&#9733; '+r.r+'</td><td><span class="web '+r.w[1]+'">'+r.w[0]+'</span></td><td class="ok">&#10003; Yes</td></tr>').join('');
+  $('#lxGo').href = WA('Hi Chris, I would like a free sample lead list: ' + t[0].toLowerCase() + ' in ' + a[0] + '.');
+}
+$('#lxTrade').addEventListener('change', renderLX); $('#lxArea').addEventListener('change', renderLX);
+$('#lxDl').addEventListener('click', () => {
+  const lines = [['Business','Area','Mobile','Google rating','Website','Checked by hand'].join(',')].concat(lxRows.map(r=>['"'+r.n+'"',r.a,mask(r.p),r.r,r.w[0],'Yes'].join(',')));
+  lines.push(''); lines.push('"Sample only. Made up businesses. Real lists come from CEVYQ Group, cevyq.com"');
+  const blob = new Blob([lines.join('\n')], {type:'text/csv'}); const u = URL.createObjectURL(blob);
+  const a = document.createElement('a'); a.href=u; a.download='CEVYQ sample leads.csv'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(u), 2000);
+});
+
+renderLX();
+CQ.initReveal();
+CQ.initNav();
+</script>
+</body>
+</html>
