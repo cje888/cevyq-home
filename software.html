@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#081633">
+<title>Business software | CEVYQ Group</title>
+<meta name="description" content="Small desktop and web apps built around how you already work. Example: MAA, My Admin Assistant, keeps every client deadline on one calendar.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Business software, made for how you work | CEVYQ Group">
+<meta property="og:description" content="Small desktop and web apps built around how you already work, not software you only half use.">
+<meta property="og:url" content="https://cevyq.com/software.html">
+<meta property="og:image" content="https://cevyq.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="cq-mark.png">
+<link rel="apple-touch-icon" href="cq-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=Michroma&display=swap" rel="stylesheet">
+<script src="https://cevyq-stats.chris-e41.workers.dev/t.js" data-card="cevyq-home" data-name="CEVYQ software page (cevyq.com)" defer></script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header class="nav" id="nav"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="CEVYQ Group home"><img src="cq-mark.png" alt=""><b>CEVYQ</b></a>
+  <nav class="navr"><a class="lnk" href="index.html#try">Try it</a><a class="lnk" href="index.html#build">What we build</a><a class="lnk" href="index.html#faq">Questions</a>
+    <a class="pill" data-t="whatsapp" target="_blank" rel="noopener" href="https://wa.me/66631101888?text=Hi%20Chris%2C%20I%20found%20CEVYQ%20online."><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-4.7A8.5 8.5 0 1 1 20.5 11.6z"/></svg><span>WhatsApp</span></a></nav>
+</div></header>
+
+<main id="top">
+<section style="padding-top:150px"><div class="wrap">
+  <span class="eyebrow rv">What we build</span>
+  <h2 class="h2 display rv d1">Business software, made for how you work</h2>
+
+  <div class="svc" style="border-top:0">
+    <div class="rv">
+      <p>Small desktop and web apps built around how you already work. No monthly software you only half use. Example: MAA, My Admin Assistant, keeps every client deadline on one calendar.</p>
+      <p style="color:#fff;font-weight:700;margin-top:18px">Pick what slows you down:</p>
+      <div class="mods" id="mods"></div>
+      <div class="go"><a class="btn wa" id="swGo" data-t="whatsapp_tools" target="_blank" rel="noopener" href="#">Talk about my app</a></div>
+    </div>
+    <div class="vis rv d2 sw"><div class="app">
+      <div class="tb"><i></i><i></i><i></i><span id="swTitle">Your business app</span></div>
+      <div class="bd"><div class="side" id="swSide"><b>Menu</b></div><div class="main" id="swMain"></div></div>
+    </div><p class="hint">Example only. Your app is built around your own work.</p>
+      <div class="proof dash"><div class="lbl">Real apps we've built</div><div class="row"><img src="img/dash-turf.webp" alt="Lawn and pest care business dashboard, a real app built by CEVYQ" loading="lazy"><img src="img/dash-agents.webp" alt="Property agents management dashboard, a real app built by CEVYQ" loading="lazy"></div></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span class="brand"><img src="cq-mark.png" alt="" style="width:28px"><b>CEVYQ</b></span><span>CEVYQ Group, Business &amp; Technology Solutions</span><a href="/privacy.html" style="color:#7f90b0">Privacy Policy</a></div></footer>
+
+<script src="js/site.js"></script>
+<script>
+const {$, $$, WA, esc} = CQ;
+
+/* ---------- Software builder ---------- */
+const MODS = [
+  {k:'clients', l:'Client list', c:'#4b4fd8', t:'Clients', b:'14 active', rows:[['Khumalo Trading','Up to date','#e3f6ea','#11683a'],['Bayview Dental','Needs a call','#fff4dd','#9a5b00'],['Greenway Motors','Up to date','#e3f6ea','#11683a'],['Coastal Cafe','New','#eef0ff','#3f44c8']]},
+  {k:'bookings', l:'Bookings', c:'#14a38b', t:'Today', b:'5 booked', rows:[['09:00  Mrs Patel, boiler service','Confirmed','#e3f6ea','#11683a'],['11:30  J. Brown, leak','On the way','#eef0ff','#3f44c8'],['14:00  Office, Unit 4','Confirmed','#e3f6ea','#11683a'],['16:30  Free slot','Open','#f1f3f7','#66708a']]},
+  {k:'quotes', l:'Quotes and invoices', c:'#e8862a', t:'Invoices', b:'£4,180 due', rows:[['INV 1042  Khumalo Trading','Paid','#e3f6ea','#11683a'],['INV 1043  Bayview Dental','Due Friday','#fff4dd','#9a5b00'],['QUO 0311  Greenway Motors','Sent','#eef0ff','#3f44c8'],['INV 1041  Coastal Cafe','Late','#fdecea','#a33']]},
+  {k:'deadlines', l:'Deadline reminders', c:'#c8323c', t:'Due soon', b:'3 this week', rows:[['VAT return, Khumalo','Tomorrow','#fdecea','#a33'],['Payroll, Bayview Dental','Thursday','#fff4dd','#9a5b00'],['Tax return, J. van Wyk','Next week','#eef0ff','#3f44c8'],['Licence renewal','Done','#e3f6ea','#11683a']]},
+  {k:'jobs', l:'Job tracking', c:'#0b6e8a', t:'Jobs', b:'8 open', rows:[['Rewire, 12 Oak Road','Day 2 of 3','#eef0ff','#3f44c8'],['Kitchen fit, Unit 7','Waiting on parts','#fff4dd','#9a5b00'],['Boiler swap, Flat 3','Finished','#e3f6ea','#11683a'],['Survey, High Street','Booked','#f1f3f7','#66708a']]},
+  {k:'stock', l:'Stock', c:'#7a4fd8', t:'Stock', b:'2 running low', rows:[['Copper pipe 15mm','Low','#fdecea','#a33'],['Sockets, double','In stock','#e3f6ea','#11683a'],['Sealant','Order Friday','#fff4dd','#9a5b00'],['Cable 2.5mm','In stock','#e3f6ea','#11683a']]}
+];
+let mods = new Set(['clients','deadlines']), modSel = 'deadlines';
+$('#mods').innerHTML = MODS.map(m=>'<button aria-pressed="false" data-k="'+m.k+'">'+m.l+'</button>').join('');
+function renderSW(){
+  $$('#mods button').forEach(b=>b.setAttribute('aria-pressed', mods.has(b.dataset.k)));
+  const on = MODS.filter(m=>mods.has(m.k));
+  if (!mods.has(modSel)) modSel = on.length ? on[on.length-1].k : null;
+  $('#swSide').innerHTML = '<b>Menu</b>' + on.map(m=>'<button class="it'+(m.k===modSel?' sel':'')+'" data-k="'+m.k+'"><i style="background:'+m.c+'"></i>'+m.l+'</button>').join('');
+  const m = MODS.find(x=>x.k===modSel);
+  $('#swMain').innerHTML = m ? '<h6>'+m.t+'<span>'+m.b+'</span></h6><div class="rows">'+m.rows.map((r,i)=>'<div style="animation-delay:'+(i*70)+'ms">'+esc(r[0])+'<em style="background:'+r[2]+';color:'+r[3]+'">'+r[1]+'</em></div>').join('')+'</div>' : '<div class="empty">Pick what slows you down,<br>and watch your app take shape.</div>';
+  $('#swTitle').textContent = on.length ? 'Your business app, ' + on.length + (on.length===1?' part':' parts') : 'Your business app';
+  $('#swGo').href = WA('Hi Chris, I would like to talk about software for my business. The parts I need: ' + (on.length ? on.map(m=>m.l.toLowerCase()).join(', ') : 'not sure yet') + '.');
+}
+$('#mods').addEventListener('click', e => { const b=e.target.closest('button'); if(!b) return; const k=b.dataset.k; if (mods.has(k)) mods.delete(k); else { mods.add(k); modSel=k; } renderSW(); });
+$('#swSide').addEventListener('click', e => { const b=e.target.closest('.it'); if(!b) return; modSel=b.dataset.k; renderSW(); });
+
+renderSW();
+CQ.initReveal();
+CQ.initNav();
+</script>
+</body>
+</html>
