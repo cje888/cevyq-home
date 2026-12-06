@@ -24,6 +24,16 @@ window.CQ = (function(){
     const onScroll = () => nav.classList.toggle('solid', scrollY>30);
     addEventListener('scroll', onScroll, {passive:true}); onScroll();
   }
+  function initNavToggle(){
+    const btn = $('#navToggle'), drop = $('#navDrop'); if (!btn || !drop) return;
+    const close = () => { drop.classList.remove('open'); btn.setAttribute('aria-expanded','false'); };
+    btn.addEventListener('click', () => {
+      const open = drop.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    drop.addEventListener('click', e => { if (e.target.closest('a')) close(); });
+    addEventListener('resize', () => { if (innerWidth > 980) close(); });
+  }
 
-  return {$, $$, WA, esc, calm, fine, waIcon, PRICES, country, initReveal, initNav};
+  return {$, $$, WA, esc, calm, fine, waIcon, PRICES, country, initReveal, initNav, initNavToggle};
 })();

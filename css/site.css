@@ -30,6 +30,11 @@ img,svg{display:block}
 .brand b{font-family:Michroma,sans-serif;font-weight:400;font-size:18px;letter-spacing:5px}
 .navr{display:flex;align-items:center;gap:26px;font-weight:600;font-size:15px;color:var(--soft)}
 .navr a.lnk:hover{color:#fff}
+.navToggle{display:none;background:none;border:0;color:var(--text);padding:6px;margin-left:10px;cursor:pointer}
+.navDrop{display:none;flex-direction:column;background:rgba(8,22,51,.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.navDrop.open{display:flex}
+.navDrop a{padding:16px 24px;font-weight:600;font-size:16px;color:var(--soft);border-bottom:1px solid var(--line)}
+.navDrop a:last-child{border-bottom:0}
 .pill{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#04331a;font-weight:800;padding:11px 18px;border-radius:999px;font-size:15px;transition:transform .2s,box-shadow .2s}
 .pill:hover{transform:translateY(-1px);box-shadow:0 10px 24px -10px rgba(37,211,102,.7)}
 
@@ -431,6 +436,7 @@ footer .brand b{font-size:14px;color:#cfd9ec}
  .stage{height:560px;margin-top:6px}
  .answer{min-height:0;margin-top:8px}
  .navr a.lnk{display:none}
+ .navToggle{display:inline-flex;align-items:center;justify-content:center}
  .try .grid,.svc{grid-template-columns:minmax(0,1fr);gap:36px}
  .svc.flip .vis{order:0}
  .preview{min-height:600px;order:-1;scroll-margin-top:80px}
