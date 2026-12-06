@@ -5,7 +5,7 @@ window.CQ = (function(){
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, fine = matchMedia('(pointer:fine)').matches;
   const waIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-4.7A8.5 8.5 0 1 1 20.5 11.6z"/></svg>';
 
-  const PRICES = {UK:['£65','United Kingdom'],US:['US$85','United States'],AU:['A$120','Australia'],SA:['R1600','South Africa'],TH:['฿1850','Thailand']};
+  const PRICES = {UK:['£65','United Kingdom'],US:['US$85','United States'],AU:['A$120','Australia'],SA:['R1600','South Africa'],TH:['฿2250','Thailand']};
   let country = 'US';
   try {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
