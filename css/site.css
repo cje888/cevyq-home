@@ -214,6 +214,10 @@ section{padding:110px 0;position:relative;overflow-x:clip}
 .h2{font-size:clamp(30px,4vw,52px);line-height:1.05;font-weight:600;max-width:20ch;margin-top:14px}
 .lead{font-size:19px;color:var(--soft);margin-top:16px;max-width:54ch}
 .light .lead{color:var(--muted)}
+.whoGrid{display:grid;grid-template-columns:200px 1fr;gap:48px;align-items:center}
+.whoPhoto{width:200px;height:200px;border-radius:50%;object-fit:cover;flex:none}
+.whoSub{margin-top:14px;font-weight:600;color:var(--ink)}
+@media (max-width:700px){.whoGrid{grid-template-columns:1fr;text-align:center;justify-items:center}.whoPhoto{width:160px;height:160px}}
 
 /* try it builder */
 .try .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:56px;align-items:center;margin-top:50px}
